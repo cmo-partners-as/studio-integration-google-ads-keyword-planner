@@ -67,3 +67,7 @@ This is a script, not a web app, so there is nothing to deploy. Run it locally o
 ## License
 
 MIT, CMO Partners AS.
+
+## Credit
+
+Built by CMO Partners. **Used in:** [CMO Studio](https://studio.cmopartners.co/).
