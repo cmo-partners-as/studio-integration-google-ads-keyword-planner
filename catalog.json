@@ -1,0 +1,10 @@
+{
+  "slug": "google-ads-keyword-planner",
+  "name": "Google Ads Keyword Planner",
+  "category": "google",
+  "summary": "Get keyword ideas and average monthly search volumes for a country and language from the Google Ads API.",
+  "usedIn": ["CMO Studio"],
+  "language": "Python 3.10+",
+  "needs": ["GOOGLE_ADS_DEVELOPER_TOKEN", "GOOGLE_ADS_CLIENT_ID", "GOOGLE_ADS_CLIENT_SECRET", "GOOGLE_ADS_REFRESH_TOKEN", "GOOGLE_ADS_CUSTOMER_ID"],
+  "deployable": false
+}

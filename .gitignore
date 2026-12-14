@@ -1,0 +1,10 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.yaml
+*.csv
+node_modules/
+.env.*
+!.env.example
+.DS_Store
